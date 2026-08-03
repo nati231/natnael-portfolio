@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Natnael Birhanu — Frontend Engineer &amp; Web Designer</title>
+<meta name="description" content="Natnael Birhanu — Frontend Engineer, Web Designer, and Computer Science Student. Portfolio of projects, skills, and services.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style (1).css">
+</head>
+<body>
+
+<!-- ================= CUSTOM CURSOR GLOW ================= -->
+<div class="cursor-glow" aria-hidden="true"></div>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar" id="navbar">
+  <div class="navbar__inner">
+    <a href="#home" class="navbar__logo">Nash<span>.</span>Tech</a>
+
+    <nav class="navbar__nav" id="navbarNav">
+
+       <!-- Mobile Close Button -->
+      <button class="nav-close" id="navClose" aria-label="Close menu">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <a href="#home" class="nav-link is-active">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#education" class="nav-link">Education</a>
+      <a href="#services" class="nav-link">Services</a>
+      <a href="#testimonials" class="nav-link">Testimonials</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <a href="#contact" class="btn btn--sm btn--primary navbar__cta">Let's Talk</a>
+
+    <button class="navbar__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navbarNav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ================= HOME / HERO ================= -->
+  <section class="hero" id="home">
+    <div class="hero__bg" aria-hidden="true">
+      <svg class="constellation" id="constellationSvg" viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid slice"></svg>
+      <div class="hero__glow hero__glow--a"></div>
+      <div class="hero__glow hero__glow--b"></div>
+    </div>
+
+    <div class="container hero__grid">
+      <div class="hero__content" data-reveal>
+        <p class="eyebrow">Hello, I'm</p>
+        <h1 class="hero__name">Natnael Birhanu</h1>
+        <div class="hero__role" aria-live="polite">
+          <span class="hero__role-text" id="roleText">Frontend Engineer</span>
+        </div>
+        <p class="hero__desc">
+          I create scalable business solutions through elegant digital experiences
+           where strategic innovation meets measurable impact while studying 
+           Computer Science and helping organizations grow with technology 
+           that lasts.
+        </p>
+        <div class="hero__actions">
+          <a href="#projects" class="btn btn--primary">
+            <span>View Projects</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="#contact" class="btn btn--ghost">Contact Me</a>
+        </div>
+
+        <div class="hero__meta">
+
+          <div class="hero__meta-divider" aria-hidden="true"></div>
+          <div class="hero__meta-item">
+            <span class="hero__meta-num">2+</span>
+            <span class="hero__meta-label">Years Learning</span>
+          </div>
+          <div class="hero__meta-divider" aria-hidden="true"></div>
+          <div class="hero__meta-item">
+            <span class="hero__meta-num">15+</span>
+            <span class="hero__meta-label">Technologies</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__visual" data-reveal>
+        <div class="hero__portrait">
+          <div class="hero__portrait-ring"></div>
+          <div class="hero__portrait-glow"></div>
+          <svg class="hero__silhouette" viewBox="0 0 400 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustrated silhouette of Natnael Birhanu">
+            <defs>
+              <linearGradient id="silGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#1a1530"/>
+                <stop offset="100%" stop-color="#0b0917"/>
+              </linearGradient>
+              <linearGradient id="silRim" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#9D6BFF"/>
+                <stop offset="100%" stop-color="#7B4DFF"/>
+              </linearGradient>
+            </defs>
+            <path d="M200 40c-46 0-78 36-78 88 0 34 12 58 30 76-58 22-96 68-104 138-4 34-4 84-4 118h312c0-34 0-84-4-118-8-70-46-116-104-138 18-18 30-42 30-76 0-52-32-88-78-88z" fill="url(#silGrad)" stroke="url(#silRim)" stroke-width="2"/>
+            <circle cx="150" cy="118" r="3" fill="#C3B1FF" opacity="0.7"/>
+            <circle cx="250" cy="118" r="3" fill="#C3B1FF" opacity="0.7"/>
+          </svg>
+          <div class="floating-chip floating-chip--1"><i class="fa-brands fa-react"></i></div>
+          <div class="floating-chip floating-chip--2"><i class="fa-brands fa-js"></i></div>
+          <div class="floating-chip floating-chip--3"><i class="fa-brands fa-figma"></i></div>
+        </div>
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section class="about" id="about">
+    <div class="container">
+      <p class="section-eyebrow" data-reveal>About</p>
+      <h2 class="section-title" data-reveal>The engineer behind the interface</h2>
+
+      <div class="about__grid">
+        <div class="about__text" data-reveal>
+          <p>
+            I'm a Computer Science student and software developer focused on
+             building digital products that solve real business challenges. 
+             I combine modern engineering with user-centered design to create 
+             scalable, reliable, and intuitive solutions that help organizations 
+             improve efficiency, streamline operations, and grow with confidence.
+          </p>
+          <p>
+           I believe great software is more than clean code—it delivers measurable value. From strategy and architecture to user experience and performance, I approach every project with a commitment to quality, innovation, and long-term impact. My goal is to build technology that not only works flawlessly but also creates meaningful results for businesses and the people who use it.
+          </p>
+          
+        </div>
+
+        <div class="about__stats" data-reveal>
+
+          <div class="stat-card">
+            <span class="stat-card__num" data-count="2">0</span>
+            <span class="stat-card__plus">+</span>
+            <span class="stat-card__label">Years Learning</span>
+          </div>
+
+          <div class="stat-card">
+            <span class="stat-card__num" data-count="10">0</span>
+            <span class="stat-card__plus">+</span>
+            <span class="stat-card__label">Happy Clients</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Professional timeline -->
+
+    </div>
+  </section>
+
+  <!-- ================= PROJECTS ================= -->
+  <section class="projects" id="projects">
+    <div class="container">
+      <p class="section-eyebrow" data-reveal>Projects</p>
+      <h2 class="section-title" data-reveal>Selected work</h2>
+      <p class="section-sub" data-reveal>A handful of products I designed, built, and shipped end to end.</p>
+
+      <div class="projects__grid">
+
+        <article class="project-card" data-reveal>
+          <div class="project-card__image">
+             <img src="assets/images/hspt.PNG" alt="AI SaaS Platform dashboard screenshot" loading="lazy"     class="project-image"
+     onclick="openImage(this.src)">
+             <span class="project-card__tag">Featured</span>
+         </div>
+          <div class="project-card__body">
+            <h3>AI Powered Hospital Management System</h3>
+ <p>An AI-powered hospital management system for patient records, appointments, billing, and healthcare.</p>
+  <ul class="project-card__stack">
+    <li>React</li>
+    <li>Node.js</li>
+    <li>Express.js</li>
+    <li>MongoDB</li>
+  </ul>
+            <div class="project-card__links">
+              
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-reveal>
+          <div class="project-card__image">
+  <img src="assets/images/applyfy.PNG" alt="AI SaaS Platform dashboard screenshot" loading="lazy" class="project-image"
+     onclick="openImage(this.src)"></div>
+          <div class="project-card__body">
+           <h3>Scholarship Finder</h3>
+<p>A student-focused platform design that helps users discover scholarship opportunities through a simple, organized, and intuitive interface.</p>
+
+<ul class="project-card__stack">
+  <li>Figma</li>
+  <li>UI Design</li>
+  <li>UX Research</li>
+</ul>
+            <div class="project-card__links">
+
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-reveal>
+          <div class="project-card__image">
+  <img src="assets/images/food.PNG" alt="AI SaaS Platform dashboard screenshot" loading="lazy" class="project-image"
+     onclick="openImage(this.src)"></div>
+          <div class="project-card__body">
+         <h3>Food Delivery App</h3>
+<p>A user-focused mobile app design created in Figma with intuitive ordering flows, clean layouts, and a seamless food delivery experience.</p>
+
+<ul class="project-card__stack">
+  <li>Figma</li>
+  <li>UI Design</li>
+  <li>UX Research</li>
+</ul>
+            <div class="project-card__links">
+
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-reveal>
+          <div class="project-card__image">
+  <img src="assets/images/e-commerce.PNG" alt="AI SaaS Platform dashboard screenshot" loading="lazy" class="project-image"
+     onclick="openImage(this.src)"></div>
+          <div class="project-card__body">
+          <h3>E-commerce Website</h3>
+<p>A modern online store with product browsing, shopping cart, and a seamless user experience designed for digital commerce.</p>
+
+<ul class="project-card__stack">
+  <li>React</li>
+  <li>Node.js</li>
+  <li>MongoDB</li>
+  <li>Tailwind CSS</li>
+</ul>
+            <div class="project-card__links">
+
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-reveal>
+          <div class="project-card__image project-card__image--5">
+             <img src="assets/images/art gallery.PNG" alt="AI SaaS Platform dashboard screenshot" loading="lazy" class="project-image"
+     onclick="openImage(this.src)">
+          </div>
+          <div class="project-card__body">
+        <h3>Art Gallery Website</h3>
+<p>A premium online gallery platform designed to display artwork with smooth animations, creative layouts, and a modern user experience.</p>
+
+<ul class="project-card__stack">
+  <li>React</li>
+  <li>Vite</li>
+  <li>Framer Motion</li>
+  <li>CSS</li>
+</ul>
+            <div class="project-card__links">
+
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-reveal>
+          <div class="project-card__image">
+  <img src="assets/images/rst.PNG" alt="AI SaaS Platform dashboard screenshot" loading="lazy" class="project-image"
+     onclick="openImage(this.src)"></div>
+          <div class="project-card__body">
+<h3>Restaurant Management System</h3>
+<p>A digital platform that streamlines restaurant operations, including menu management, order processing, customer service, and sales tracking.</p>
+
+<ul class="project-card__stack">
+  <li>React</li>
+  <li>Node.js</li>
+  <li>MongoDB</li>
+  <li>Express.js</li>
+</ul>
+            <div class="project-card__links">
+
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EDUCATION ================= -->
+  <section class="education" id="education">
+    <div class="container">
+      <p class="section-eyebrow" data-reveal>Education</p>
+      <h2 class="section-title" data-reveal>Educational background</h2>
+
+      <div class="edu-timeline">
+        <div class="edu-timeline__line" aria-hidden="true"></div>
+
+
+
+        <div class="edu-item" data-reveal>
+          <div class="edu-item__dot"><i class="fa-solid fa-graduation-cap"></i></div>
+          <div class="edu-item__card">
+            <span class="edu-item__date">2024 — Present</span>
+            <h3>B.Sc. Computer Science</h3>
+           <p>Pursuing a Bachelor's degree in Computer Science at Unity University, developing expertise in software engineering, database systems, algorithms, and full-stack web technologies.</p>
+
+          </div>
+        </div>
+
+        <div class="edu-item" data-reveal>
+          <div class="edu-item__dot"><i class="fa-solid fa-certificate"></i></div>
+          <div class="edu-item__card">
+            <span class="edu-item__date">2024</span>
+            <h3>Frontend Development</h3>
+            <p>Professional certification covering modern JavaScript, React, and responsive design.</p>
+   
+          </div>
+        </div>
+
+        <div class="edu-item" data-reveal>
+          <div class="edu-item__dot"><i class="fa-solid fa-laptop-code"></i></div>
+          <div class="edu-item__card">
+            <span class="edu-item__date">2025</span>
+            <h3>UI/UX Design Bootcamp</h3>
+            <p>Intensive bootcamp on design systems, prototyping, and user research methods.</p>
+       
+          </div>
+        </div>
+
+        <div class="edu-item" data-reveal>
+          <div class="edu-item__dot"><i class="fa-solid fa-book-open"></i></div>
+          <div class="edu-item__card">
+            <span class="edu-item__date">Ongoing</span>
+            <h3>Continuous Online Learning</h3>
+            <p>Self-directed study across system design, performance, and emerging web technologies.</p>
+          
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SERVICES ================= -->
+  <section class="services" id="services">
+    <div class="container">
+      <p class="section-eyebrow" data-reveal>Services</p>
+      <h2 class="section-title" data-reveal>How I can help</h2>
+
+      <div class="services__grid">
+        <div class="service-card" data-reveal>
+          <div class="service-card__icon"><i class="fa-solid fa-code"></i></div>
+          <h3>Frontend Development</h3>
+          <p>Robust, well-structured interfaces built with modern frameworks and best practices.</p>
+        </div>
+        <div class="service-card" data-reveal>
+          <div class="service-card__icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+          <h3>Responsive Website Design</h3>
+          <p>Layouts that adapt flawlessly across desktop, tablet, and mobile devices.</p>
+        </div>
+   
+     
+        <div class="service-card" data-reveal>
+          <div class="service-card__icon"><i class="fa-solid fa-gauge-high"></i></div>
+          <h3>Website Optimization</h3>
+          <p>Performance audits and improvements for faster, smoother experiences.</p>
+        </div>
+           <div class="service-card" data-reveal>
+          <div class="service-card__icon"><i class="fa-solid fa-pen-ruler"></i></div>
+          <h3>UI/UX Design</h3>
+          <p>User-centered interfaces grounded in research, wireframes, and testing.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TESTIMONIALS ================= -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <p class="section-eyebrow" data-reveal>Testimonials</p>
+      <h2 class="section-title" data-reveal>What clients say</h2>
+
+      <div class="testimonials__grid">
+        <div class="testimonial-card" data-reveal>
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__text">"Natnael understood our goals from day one and built exactly what we envisioned. The final result was exceptional."</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">EC</div>
+            <div>
+              <span class="testimonial-card__name">Ethan Carter</span>
+              <span class="testimonial-card__company">Founder & CEO, VELORA</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card" data-reveal>
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__text">"The elegant design and smooth experience perfectly captured our restaurant's Japanese identity and vision."</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">RS</div>
+            <div>
+              <span class="testimonial-card__name">Renji Sato</span>
+              <span class="testimonial-card__company">Founder, Kurohana</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card" data-reveal>
+          <div class="testimonial-card__stars">★★★★</div>
+          <p class="testimonial-card__text">"Creative, thoughtful, and user-focused. The design captured our vision and made Applyfy easier for students to use."</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">MA</div>
+            <div>
+              <span class="testimonial-card__name">Maya Anderson</span>
+              <span class="testimonial-card__company">Founder & CEO, Applyfy</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card" data-reveal>
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__text">"One of the smoothest collaborations we've had with a developer. The final site exceeded expectations."</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">YM</div>
+            <div>
+              <span class="testimonial-card__name">Yonas Mulugeta</span>
+              <span class="testimonial-card__company">Founder, Artyo Art Gallery</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <p class="section-eyebrow" data-reveal>Contact</p>
+      <h2 class="section-title" data-reveal>Let's build something</h2>
+      <p class="section-sub" data-reveal>Have a project in mind or just want to talk shop? My inbox is open.</p>
+
+      <div class="contact__grid">
+        <div class="contact__info" data-reveal>
+          <a href="mailto:natnaelbirhanu401@gmail.com" class="contact__item" target="_blank">
+            <span class="contact__icon"><i class="fa-solid fa-envelope"></i></span>
+            <span>
+              <span class="contact__label">Email</span>
+              <span class="contact__value">natnaelbirhanu401@gmail.com</span>
+            </span>
+          </a>
+          <a href="tel:+251900000000" class="contact__item">
+            <span class="contact__icon"><i class="fa-solid fa-phone"></i></span>
+            <span>
+              <span class="contact__label">Phone</span>
+              <span class="contact__value">+251 929 918 517</span>
+            </span>
+          </a>
+          <div class="contact__item">
+            <span class="contact__icon"><i class="fa-solid fa-location-dot"></i></span>
+            <span>
+              <span class="contact__label">Location</span>
+              <span class="contact__value">Addis Ababa, Ethiopia</span>
+            </span>
+          </div>
+          <a href="https://www.linkedin.com/in/natnael-birhanu-1a68a131a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" class="contact__item" target="_blank">
+            <span class="contact__icon"><i class="fa-brands fa-linkedin-in"></i></span>
+            <span>
+              <span class="contact__label">LinkedIn</span>
+              <span class="contact__value">/in/natnael-birhanu</span>
+            </span>
+          </a>
+          <a href="https://github.com/nati231" class="contact__item" target="_blank">
+            <span class="contact__icon"><i class="fa-brands fa-github"></i></span>
+            <span>
+              <span class="contact__label">GitHub</span>
+              <span class="contact__value">github.com/natnael-birhanu</span>
+            </span>
+          </a>
+          <a href="https://t.me//nhatb" class="contact__item" target="_blank">
+            <span class="contact__icon"><i class="fa-brands fa-telegram"></i></span>
+            <span>
+              <span class="contact__label">Telegram</span>
+              <span class="contact__value">@nhatb</span>
+            </span>
+          </a>
+        </div>
+
+        <form class="contact__form" id="contactForm" data-reveal novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required>
+              <span class="form-error" id="nameError"></span>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@email.com" required>
+              <span class="form-error" id="emailError"></span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="What's this about?" required>
+            <span class="form-error" id="subjectError"></span>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+            <span class="form-error" id="messageError"></span>
+          </div>
+          <button type="submit" class="btn btn--primary btn--block">
+            <span id="submitLabel">Send Message</span>
+            <i class="fa-solid fa-paper-plane"></i>
+          </button>
+          <p class="form-success" id="formSuccess" role="status">Message sent — I'll reply within 24 hours.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="container footer__grid">
+    <div class="footer__brand">
+      <a href="#home" class="navbar__logo">Nash<span>.</span>Tech</a>
+      <p>Frontend Engineer &amp; Computer Science Student, crafting elegant, purposeful interfaces.</p>
+    </div>
+
+    <div class="footer__links">
+      <span class="footer__heading">Quick Links</span>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <div class="footer__social">
+      <span class="footer__heading">Elsewhere</span>
+      <div class="footer__icons">
+        <a href="https://www.linkedin.com/in/natnael-birhanu-1a68a131a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" aria-label="LinkedIn" target="_blank">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+
+        <a href="https://github.com/nati231" aria-label="GitHub" target="_blank">
+          <i class="fa-brands fa-github"></i>
+        </a>
+
+        <a href="https://t.me/nhatb" aria-label="Telegram" target="_blank">
+          <i class="fa-brands fa-telegram"></i>
+        </a>
+
+        <!-- Instagram -->
+        <a href="https://instagram.com/nha_tty1" aria-label="Instagram" target="_blank">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer__bottom">
+    <p>&copy; <span id="year"></span> Natnael Birhanu. All rights reserved.</p>
+    <p class="footer__credit">Designed and Developed by Natnael Birhanu</p>
+  </div>
+</footer>
+
+
+<!-- Image Fullscreen Viewer -->
+<div class="image-modal" id="imageModal">
+  <span class="image-close" onclick="closeImage()">&times;</span>
+  <img id="fullImage" src="" alt="Full Screen Image">
+</div>
+
+<script src="script (1).js"></script>
+</body>
+</html>
